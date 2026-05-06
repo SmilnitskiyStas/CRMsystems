@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-app-bg text-ink-900 antialiased;
+  }
+
+  input[type="search"]::-webkit-search-decoration,
+  input[type="search"]::-webkit-search-cancel-button,
+  input[type="search"]::-webkit-search-results-button,
+  input[type="search"]::-webkit-search-results-decoration {
+    -webkit-appearance: none;
+    appearance: none;
+  }
+
+  input[type="search"]::-ms-clear,
+  input[type="search"]::-ms-reveal {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+}
+
+@layer components {
+  .card-surface {
+    @apply rounded-card border border-app-border/80 bg-app-surface shadow-soft;
+  }
+
+  .btn-primary {
+    @apply inline-flex min-h-[40px] items-center justify-center gap-2 rounded-xl border border-brand-strong/10 bg-brand-active px-4 py-2.5 text-sm font-semibold text-white shadow-[0_1px_2px_rgba(15,23,42,0.12)] transition;
+  }
+
+  .btn-primary:hover {
+    @apply bg-brand-strong shadow-[0_4px_12px_rgba(23,146,135,0.22)];
+  }
+
+  .btn-secondary,
+  .btn-utility {
+    @apply inline-flex min-h-[40px] items-center justify-center gap-2 rounded-xl border border-app-border bg-white px-4 py-2.5 text-sm font-semibold text-ink-900 shadow-soft transition;
+  }
+
+  .btn-secondary:hover,
+  .btn-utility:hover {
+    @apply border-brand-active/40 bg-app-subtle;
+  }
+
+  .btn-tertiary {
+    @apply inline-flex min-h-[40px] items-center justify-center gap-2 rounded-xl border border-transparent px-3 py-2 text-sm font-semibold text-ink-700 transition;
+  }
+
+  .btn-tertiary:hover {
+    @apply bg-app-subtle text-ink-900;
+  }
+
+  .status-pill {
+    @apply inline-flex min-h-[34px] items-center justify-center rounded-full border px-3 py-2 text-sm font-semibold whitespace-nowrap;
+  }
+
+  .status-pill-critical {
+    @apply status-pill border-rose-200 bg-rose-50 text-status-critical;
+  }
+
+  .status-pill-warning {
+    @apply status-pill border-amber-200 bg-amber-50 text-amber-700;
+  }
+
+  .status-pill-escalated {
+    @apply status-pill border-red-300 bg-red-50 text-status-critical;
+  }
+}

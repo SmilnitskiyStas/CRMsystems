@@ -1,0 +1,692 @@
+{
+  "appShell": {
+    "brandSubtitle": "Inventory & Expiry Control",
+    "searchLabel": "Search",
+    "searchPlaceholder": "Search products, stores, users...",
+    "notificationsLabel": "Notifications",
+    "collapse": "Collapse",
+    "userRole": "Admin",
+    "tagline": "Retail inventory, batch expiry control, Telegram workflows, and action tracking",
+    "languageLabel": "Language",
+    "navigation": {
+      "dashboard": "Dashboard",
+      "productIntake": "Product Intake",
+      "storeLayout": "Store Layout",
+      "products": "Products",
+      "batches": "Batches",
+      "stores": "Stores",
+      "users": "Users",
+      "activityLog": "Activity Log",
+      "notifications": "Notifications",
+      "analytics": "Analytics",
+      "settings": "Settings"
+    }
+  },
+  "dashboard": {
+    "metaTitle": "Dashboard",
+    "metaDescription": "CRM_Systems dashboard with expiry risk, active batches, urgent items, and recent store activity.",
+    "eyebrow": "Overview",
+    "title": "Dashboard",
+    "subtitle": "Operational view of inventory, batches, and expiry control status across all stores.",
+    "criticalZones": "4 critical zones",
+    "warningZones": "3 warning zones",
+    "reviewUrgent": "Review urgent items",
+    "metrics": {
+      "totalStores": "Total Stores",
+      "totalProducts": "Total Products",
+      "activeBatches": "Active Batches",
+      "pendingChecks": "Pending Checks",
+      "overdue": "Overdue",
+      "escalated": "Escalated",
+      "trendStores": "+1 this month",
+      "trendProducts": "+12 synced",
+      "trendPending": "-2 vs yesterday",
+      "trendOverdue": "Needs attention"
+    },
+    "riskByStore": {
+      "title": "Expiry Risk by Store",
+      "subtitle": "Pending, reviewed, and overdue cases per location",
+      "legendPending": "Pending",
+      "legendReviewed": "Reviewed",
+      "legendOverdue": "Overdue"
+    },
+    "casesByStatus": {
+      "title": "Cases by Status",
+      "subtitle": "Distribution of active operational cases",
+      "cases": "cases",
+      "pending": "Pending",
+      "overdue": "Overdue",
+      "reviewed": "Reviewed",
+      "discussionRequired": "Discussion Required",
+      "completed": "Completed"
+    },
+    "actions": {
+      "title": "Most Common Actions",
+      "subtitle": "What store teams do most frequently after review",
+      "discounted": "Discounted",
+      "removed": "Removed",
+      "checkedOk": "Checked OK",
+      "leftOnShelf": "Left on Shelf",
+      "notFound": "Not Found"
+    },
+    "urgentItems": {
+      "title": "Urgent Items",
+      "subtitle": "Products requiring immediate action or manager review",
+      "viewAll": "View all",
+      "statuses": {
+        "overdue": "Overdue",
+        "pending": "Pending",
+        "escalated": "Escalated"
+      }
+    },
+    "recentActivity": {
+      "title": "Recent Activity",
+      "subtitle": "Latest staff actions, escalations, and Telegram events"
+    }
+  },
+  "products": {
+    "metaTitle": "Products",
+    "metaDescription": "CRM_Systems product catalog with product search, category filtering, and new product creation.",
+    "eyebrow": "Catalog",
+    "title": "Products",
+    "subtitle": "Manage the product catalog, standardize categories, and add new goods before they enter batch and expiry workflows.",
+    "summary": {
+      "totalProducts": "Total Products",
+      "active": "Active",
+      "categories": "Categories"
+    },
+    "catalog": {
+      "title": "Product Catalog",
+      "subtitle": "Search products by barcode, article, or name and add new catalog entries.",
+      "searchPlaceholder": "Search by name, article, or barcode...",
+      "categoryAll": "All Categories",
+      "empty": "No products match the current filters."
+    },
+    "table": {
+      "article": "Article",
+      "barcode": "Barcode",
+      "productName": "Product Name",
+      "category": "Category",
+      "unit": "Unit",
+      "status": "Status"
+    },
+    "actions": {
+      "add": "Add Product",
+      "close": "Close",
+      "cancel": "Cancel",
+      "save": "Save Product"
+    },
+    "modal": {
+      "eyebrow": "New Catalog Entry",
+      "title": "Add Product",
+      "subtitle": "Create a new product so it can be used in intake, batches, and expiry workflows.",
+      "categoriesEyebrow": "Reference",
+      "categoriesTitle": "Product Categories",
+      "categoriesSubtitle": "Review the currently used product categories in the catalog.",
+      "closeCategories": "Close categories",
+      "categoryProductsCount": "products",
+      "newCategoryTitle": "Add category",
+      "newCategoryPlaceholder": "Category name",
+      "saveCategory": "Add category",
+      "openCategoryCreate": "Create category"
+    },
+    "form": {
+      "productName": "Product Name",
+      "article": "Article",
+      "barcode": "Barcode",
+      "category": "Category",
+      "unit": "Unit",
+      "status": "Status",
+      "placeholders": {
+        "productName": "Product name",
+        "article": "ART-10011",
+        "barcode": "4901234567901",
+        "category": "Select category"
+      }
+    },
+    "statusValues": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "errors": {
+      "required": "Fill in product name, article, barcode, and category.",
+      "duplicateBarcode": "A product with this barcode already exists.",
+      "duplicateCategory": "This category already exists.",
+      "emptyCategory": "Enter a category name before saving."
+    }
+  },
+  "productIntake": {
+    "metaTitle": "Product Intake",
+    "metaDescription": "Operational product intake screen with barcode lookup, batch opening and closing, and user accountability.",
+    "title": "Product Intake",
+    "subtitle": "Receive goods into store batches, scan or match products, and keep a clear intake history by user and batch.",
+    "summary": {
+      "store": "Current Store",
+      "openBatches": "Open Batches",
+      "batchItems": "Current Batch Items"
+    },
+    "filters": {
+      "store": "Store",
+      "date": "Delivery Date"
+    },
+    "actions": {
+      "scan": "Lookup barcode",
+      "addToBatch": "Add to batch",
+      "clear": "Clear form",
+      "createBatch": "Create Batch",
+      "openBatch": "Open Batch",
+      "closeBatch": "Close Batch"
+    },
+    "lookup": {
+      "found": "Barcode found",
+      "notFound": "Barcode not found - create a new product record",
+      "hint": "If the product already exists, item details are loaded automatically."
+    },
+    "productForm": {
+      "title": "Product Intake Form",
+      "subtitle": "Scan a barcode or enter the product details before adding it into the selected batch."
+    },
+    "batchManagement": {
+      "title": "Batch Management",
+      "subtitle": "Open a new delivery batch, switch between same-day batches, and close them when intake is finished.",
+      "open": "Open",
+      "closed": "Closed"
+    },
+    "currentBatch": {
+      "title": "Products in Current Batch",
+      "empty": "No products have been added to the selected batch yet."
+    },
+    "batchHistory": {
+      "title": "Batch History",
+      "createdBy": "Created by",
+      "openedAt": "Opened at",
+      "closedAt": "Closed at",
+      "empty": "No batches found for the selected store and delivery date."
+    },
+    "activity": {
+      "title": "Activity Timeline",
+      "empty": "No intake activity recorded for the selected batch."
+    },
+    "userAccountability": {
+      "currentUser": "Current User"
+    },
+    "form": {
+      "barcode": "Barcode",
+      "article": "Article",
+      "productName": "Product Name",
+      "category": "Category",
+      "unit": "Unit",
+      "quantity": "Quantity",
+      "expiryDate": "Expiry Date",
+      "selectBatch": "Selected Batch",
+      "batchNumber": "Batch Number",
+      "deliveryDate": "Delivery Date",
+      "notes": "Notes"
+    },
+    "placeholders": {
+      "barcode": "4901234567890",
+      "article": "ART-10011",
+      "productName": "Product name",
+      "category": "Category",
+      "quantity": "24 pcs",
+      "batchNumber": "DM-2026-04-30-C",
+      "notes": "Short intake note"
+    },
+    "table": {
+      "product": "Product",
+      "barcode": "Barcode",
+      "quantity": "Quantity",
+      "expiryDate": "Expiry Date",
+      "addedBy": "Added By",
+      "lastEditedBy": "Last Edited By"
+    },
+    "errors": {
+      "productRequired": "Fill in barcode, article, product name, category, quantity, and expiry date before adding the product.",
+      "batchRequired": "Fill in batch number and delivery date before creating a batch.",
+      "batchDuplicate": "A batch with this number already exists for the selected store.",
+      "batchClosed": "This batch is closed. Reopen it or select another open batch before adding products.",
+      "batchSelect": "Select or create a batch before adding products."
+    }
+  },
+  "batches": {
+    "metaTitle": "Batches",
+    "metaDescription": "Batch registry with expiry dates, store assignments, statuses, and employee actions.",
+    "eyebrow": "Monitoring",
+    "title": "Product Batches",
+    "subtitle": "Track batches, expiry dates, and employee actions.",
+    "registryTitle": "Batch Registry",
+    "records": "records",
+    "searchPlaceholder": "Search product or store...",
+    "storeAll": "All Stores",
+    "statusAll": "All Statuses",
+    "empty": "No batches match the current filters.",
+    "table": {
+      "product": "Product",
+      "store": "Store",
+      "qty": "Qty",
+      "expiry": "Expiry",
+      "delivery": "Delivery",
+      "notified": "Notified",
+      "status": "Status",
+      "action": "Action",
+      "flags": "Flags"
+    },
+    "statuses": {
+      "new": "New",
+      "pending": "Pending",
+      "reviewed": "Reviewed",
+      "discussionRequired": "Discussion Required",
+      "completed": "Completed",
+      "overdue": "Overdue"
+    },
+    "actions": {
+      "discounted": "Discounted",
+      "removed": "Removed",
+      "checkedOk": "Checked Ok"
+    },
+    "detail": {
+      "back": "Back to batches",
+      "title": "Batch Details",
+      "edit": "Edit Batch",
+      "saveChanges": "Save Changes",
+      "cancelEdit": "Cancel",
+      "permissionsTitle": "Editing Permissions",
+      "editableNotice": "Only Admin and Store Manager can update operational fields for this batch.",
+      "readOnlyNotice": "This view is read-only. Only Admin and Store Manager can edit this batch.",
+      "currentRoleLabel": "Current Role",
+      "savedNotice": "Changes were saved in the current interface session.",
+      "localStateHint": "This prototype currently saves changes locally in the page state only.",
+      "editableFieldsHint": "Operational fields",
+      "statusField": "Status",
+      "employeeNotePlaceholder": "Add a note for the batch resolution or manager review...",
+      "noteEmpty": "No employee note added yet.",
+      "toggleDiscussionRequired": "Mark as discussion required",
+      "yes": "Yes",
+      "no": "No",
+      "adminDecisionEmpty": "No admin decision recorded yet.",
+      "defaultApproveDecision": "Approved by admin. Proceed with resolution and close the case.",
+      "defaultMoreInfoDecision": "Need more store-level context before final resolution.",
+      "escalatedLabel": "Escalated",
+      "roles": {
+        "admin": "Admin",
+        "store_manager": "Store Manager",
+        "manager": "Manager",
+        "user": "User"
+      },
+      "batchInformation": "Batch Information",
+      "product": "Product",
+      "store": "Store",
+      "quantity": "Quantity",
+      "expiryDate": "Expiry Date",
+      "deliveryDate": "Delivery Date",
+      "daysUntilExpiry": "Days Until Expiry",
+      "assignedTo": "Assigned To",
+      "notified": "Notified",
+      "category": "Category",
+      "actionResolution": "Action & Resolution",
+      "actionTaken": "Action Taken",
+      "noAction": "No action yet",
+      "employeeNote": "Employee Note",
+      "discussionRequired": "Discussion Required",
+      "escalation": "Escalation",
+      "escalationReason": "Escalation Reason",
+      "adminDecision": "Admin Decision",
+      "adminDecisionPlaceholder": "Enter admin decision...",
+      "approveResolve": "Approve & Resolve",
+      "requestMoreInfo": "Request More Info",
+      "activityTimeline": "Activity Timeline",
+      "notificationsSent": "Notifications Sent",
+      "delivered": "delivered"
+    }
+  },
+  "stores": {
+    "metaTitle": "Stores",
+    "metaDescription": "Retail store locations with responsible managers, contact details, and batch risk indicators.",
+    "title": "Stores",
+    "subtitle": "Manage retail store locations",
+    "locationsTitle": "Store Locations",
+    "records": "records",
+    "searchPlaceholder": "Search...",
+    "batchLabel": "batches",
+    "overdueLabel": "overdue",
+    "escalatedLabel": "escalated",
+    "empty": "No stores match the current search.",
+    "statuses": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "actions": {
+      "add": "Add Store",
+      "viewDetails": "View Details",
+      "save": "Save Store",
+      "cancel": "Cancel",
+      "close": "Close"
+    },
+    "modal": {
+      "eyebrow": "New Store",
+      "title": "Add Store",
+      "subtitle": "Create a new store location for inventory, batch, and expiry workflows."
+    },
+    "form": {
+      "code": "Store Code",
+      "name": "Store Name",
+      "address": "Address",
+      "manager": "Responsible Manager",
+      "phone": "Phone",
+      "status": "Status",
+      "placeholders": {
+        "code": "ST-006",
+        "name": "Northside Market",
+        "address": "742 Cedar Ave, Seattle",
+        "manager": "Olivia Carter",
+        "phone": "+1-206-555-0606"
+      }
+    },
+    "errors": {
+      "required": "Fill in store code, store name, address, responsible manager, and phone.",
+      "duplicateCode": "A store with this code already exists."
+    },
+    "detail": {
+      "title": "Store Details",
+      "back": "Back to stores",
+      "problemItemsTitle": "Problem Items in This Store",
+      "problemItemsSubtitle": "Review the batches with near-expiry, overdue, or escalated products for this location.",
+      "storeInfoTitle": "Store Information",
+      "activityTitle": "Store Activity",
+      "noProblems": "No problematic batches found for this store.",
+      "noActivity": "No recent activity recorded for this store.",
+      "summary": {
+        "totalBatches": "Total Batches",
+        "problemBatches": "Problem Batches",
+        "pending": "Pending Review",
+        "manager": "Responsible Manager",
+        "overdue": "overdue",
+        "escalated": "escalated"
+      },
+      "table": {
+        "product": "Product",
+        "batch": "Batch",
+        "expiry": "Expiry",
+        "status": "Status",
+        "issueLevel": "Issue Level",
+        "action": "Action",
+        "viewBatch": "Open Batch"
+      },
+      "issueLevels": {
+        "critical": "Critical",
+        "warning": "Warning",
+        "escalated": "Escalated"
+      },
+      "info": {
+        "address": "Address",
+        "manager": "Manager",
+        "phone": "Phone",
+        "latestIssue": "Latest Issue"
+      }
+    }
+  },
+  "users": {
+    "metaTitle": "Users",
+    "metaDescription": "Employee directory with roles, stores, Telegram IDs, and user statuses.",
+    "directoryTitle": "User Directory",
+    "records": "records",
+    "searchPlaceholder": "Search...",
+    "empty": "No users match the current filters.",
+    "filters": {
+      "allRoles": "All Roles"
+    },
+    "roles": {
+      "admin": "Admin",
+      "storeManager": "Store Manager",
+      "manager": "Manager",
+      "user": "User"
+    },
+    "statuses": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "table": {
+      "name": "Name",
+      "store": "Store",
+      "telegramId": "Telegram ID",
+      "role": "Role",
+      "status": "Status"
+    },
+    "actions": {
+      "add": "Add User",
+      "edit": "Edit user",
+      "save": "Save User",
+      "saveChanges": "Save Changes",
+      "cancel": "Cancel",
+      "close": "Close"
+    },
+    "modal": {
+      "eyebrow": "New User",
+      "title": "Add User",
+      "editEyebrow": "Edit User",
+      "editTitle": "Edit User",
+      "subtitle": "Manage employees, roles, store assignment, and Telegram connection details."
+    },
+    "form": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "store": "Store",
+      "telegramId": "Telegram ID",
+      "role": "Role",
+      "status": "Status",
+      "placeholders": {
+        "firstName": "John",
+        "lastName": "Smith",
+        "email": "john@crm.com",
+        "telegramId": "987654321"
+      }
+    },
+    "errors": {
+      "required": "Fill in first name, last name, email, store, and Telegram ID.",
+      "duplicateTelegramId": "A user with this Telegram ID already exists."
+    }
+  },
+  "activityLog": {
+    "metaTitle": "Activity Log",
+    "metaDescription": "Audit trail of system actions across batches, notifications, products, and stores.",
+    "auditTrailTitle": "Audit Trail",
+    "records": "records",
+    "searchPlaceholder": "Search...",
+    "empty": "No activity records match the current filters.",
+    "filters": {
+      "allActionTypes": "All Action Type"
+    },
+    "table": {
+      "timestamp": "Timestamp",
+      "action": "Action",
+      "description": "Description",
+      "user": "User",
+      "store": "Store",
+      "changes": "Changes"
+    },
+    "types": {
+      "escalated": "escalated",
+      "actionTaken": "action taken",
+      "batchUpdated": "batch updated",
+      "notificationSent": "notification sent",
+      "statusChanged": "status changed",
+      "batchCreated": "batch created",
+      "productCreated": "product created",
+      "storeCreated": "store created"
+    }
+  },
+  "notifications": {
+    "metaTitle": "Notifications",
+    "metaDescription": "Notification log for Telegram and system messages sent across stores, products, and batches.",
+    "historyTitle": "Notification History",
+    "records": "records",
+    "searchPlaceholder": "Search...",
+    "empty": "No notifications match the current filters.",
+    "filters": {
+      "allType": "All Type"
+    },
+    "actions": {
+      "openDetails": "Open details",
+      "openStore": "Open store",
+      "openBatch": "Open batch"
+    },
+    "table": {
+      "sentAt": "Sent At",
+      "type": "Type",
+      "channel": "Channel",
+      "recipient": "Recipient",
+      "store": "Store",
+      "product": "Product",
+      "messagePreview": "Message Preview",
+      "status": "Status"
+    },
+    "types": {
+      "escalation": "escalation",
+      "overdueAlert": "overdue alert",
+      "reminder": "reminder",
+      "statusUpdate": "status update",
+      "expiryWarning": "expiry warning"
+    },
+    "channels": {
+      "telegram": "telegram"
+    },
+    "statuses": {
+      "delivered": "Delivered",
+      "sent": "Sent",
+      "failed": "Failed"
+    },
+    "detail": {
+      "title": "Notification Details",
+      "back": "Back to notifications",
+      "messageTitle": "Message Body",
+      "contextTitle": "Delivery Context",
+      "metadataTitle": "Message Metadata",
+      "relatedTitle": "Related Records",
+      "logTitle": "Delivery Log",
+      "sentAt": "Sent At",
+      "sentBy": "Sent By",
+      "attempts": "Attempts",
+      "lastAttempt": "Last Attempt",
+      "channel": "Channel",
+      "externalId": "External ID",
+      "failureReason": "Failure Reason",
+      "relatedBatch": "Related Batch"
+    }
+  },
+  "analytics": {
+    "metaTitle": "Analytics",
+    "metaDescription": "Store-level analytics for expiry risk, staff response, escalations, and category performance.",
+    "title": "Analytics",
+    "subtitle": "Track store risk, category pressure, staff response time, and case resolution performance.",
+    "filters": {
+      "allStores": "All Stores",
+      "period7d": "Last 7 days",
+      "period30d": "Last 30 days",
+      "period90d": "Last 90 days"
+    },
+    "metrics": {
+      "avgResolutionTime": "Average Resolution Time",
+      "overdueCases": "Overdue Cases",
+      "escalatedCases": "Escalated Cases",
+      "responseRate": "Staff Response Rate",
+      "overdueHint": "Current filtered store scope",
+      "escalatedHint": "Cases requiring manager review",
+      "responseHint": "Notifications answered in target window"
+    },
+    "storeRisk": {
+      "title": "Store-Level Risk",
+      "avgResolution": "Avg resolution",
+      "overdue": "overdue",
+      "escalated": "escalated",
+      "responseRate": "response rate"
+    },
+    "resolutionFunnel": {
+      "title": "Resolution Funnel",
+      "warned": "Warned",
+      "reviewed": "Reviewed",
+      "resolved": "Resolved",
+      "escalated": "Escalated"
+    },
+    "categoryRisk": {
+      "title": "Category Risk Pressure"
+    },
+    "staffActivity": {
+      "title": "Staff Activity",
+      "actions": "Actions",
+      "avgResponse": "Avg response",
+      "minutes": "min",
+      "escalations": "Escalations"
+    }
+  },
+  "settings": {
+    "metaTitle": "Settings",
+    "metaDescription": "Integration settings, notification rules, expiry thresholds, and access overview for CRM_Systems.",
+    "title": "Settings",
+    "subtitle": "Control integrations, expiry rules, default behavior, and role access from one place.",
+    "actions": {
+      "reset": "Reset",
+      "save": "Save Settings"
+    },
+    "status": {
+      "connected": "Connected"
+    },
+    "telegram": {
+      "title": "Telegram Integration",
+      "subtitle": "Manage bot connection health and delivery behavior.",
+      "botName": "Bot Name",
+      "lastSync": "Last Sync",
+      "enabled": "Telegram delivery enabled",
+      "enabledHint": "Allow operational reminders and escalation messages to be sent to Telegram users.",
+      "digest": "Daily digest enabled",
+      "digestHint": "Send a daily summary of overdue, escalated, and unresolved cases."
+    },
+    "notifications": {
+      "title": "Notification Rules",
+      "subtitle": "Define how reminders and escalation flows should behave.",
+      "autoReminder": "Automatic reminder follow-up",
+      "autoReminderHint": "Retry reminders for unresolved cases when no employee response was received.",
+      "managerEscalation": "Automatic manager escalation",
+      "managerEscalationHint": "Escalate cases with no resolution after the configured critical threshold."
+    },
+    "thresholds": {
+      "title": "Expiry Thresholds",
+      "subtitle": "Set the day windows for warning and critical reminder scenarios.",
+      "warningDays": "Primary warning window",
+      "criticalDays": "Critical escalation window"
+    },
+    "roles": {
+      "title": "Role Access Overview",
+      "subtitle": "Review which permission scope each role has in the current system design.",
+      "admin": "Admin",
+      "storeManager": "Store Manager",
+      "manager": "Manager",
+      "user": "User",
+      "fullAccess": "Full access",
+      "storeScope": "Store scope",
+      "limitedEdit": "Limited edit",
+      "operational": "Operational",
+      "adminHint": "Can manage settings, users, products, batches, escalations, and analytics across all stores.",
+      "storeManagerHint": "Can review, edit, and resolve cases inside the assigned store, including escalated batches.",
+      "managerHint": "Can process batch actions and review operational cases, but cannot manage system settings.",
+      "userHint": "Can receive Telegram reminders, perform operational actions, and leave notes."
+    },
+    "system": {
+      "title": "System Preferences",
+      "subtitle": "Default application settings and future integration placeholders.",
+      "defaultLanguage": "Default language",
+      "environment": "Environment",
+      "placeholder": "Future modules for API keys, n8n workflow mapping, audit retention, and advanced access policies will appear here."
+    }
+  },
+  "localeSwitcher": {
+    "uk": "Ukrainian",
+    "en": "English"
+  },
+  "localeLanding": {
+    "title": "Choose language",
+    "subtitle": "Open the CRM interface in the language you need.",
+    "uk": "Open Ukrainian version",
+    "en": "Open English version"
+  }
+}
