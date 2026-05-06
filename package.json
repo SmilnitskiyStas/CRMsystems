@@ -2,12 +2,16 @@
   "name": "crm-systems",
   "private": true,
   "workspaces": [
-    "apps/web"
+    "apps/web",
+    "apps/api"
   ],
   "scripts": {
     "dev": "npm --workspace apps/web run dev",
+    "dev:api": "npm --workspace apps/api run dev",
     "build": "npm --workspace apps/web run build",
     "preview": "npm --workspace apps/web run preview",
-    "start": "npm --workspace apps/web run preview"
+    "start": "npm --workspace apps/web run preview",
+    "start:api": "npm --workspace apps/api run start",
+    "start:stack": "node ./scripts/start-stack.mjs"
   }
 }

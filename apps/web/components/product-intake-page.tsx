@@ -219,9 +219,14 @@ function statusBadge(status: BatchStatus, copy: Messages["productIntake"]) {
 type ProductIntakePageProps = {
   locale: Locale;
   messages: Messages;
+  entrySource?: "telegram" | "messenger";
 };
 
-export function ProductIntakePage({ locale, messages }: ProductIntakePageProps) {
+export function ProductIntakePage({
+  locale,
+  messages,
+  entrySource,
+}: ProductIntakePageProps) {
   const copy = messages.productIntake;
   const activeStores = storeRecords.filter((store) => store.status === "active");
   const [batches, setBatches] = useState<BatchSession[]>(initialBatches);
@@ -451,6 +456,25 @@ export function ProductIntakePage({ locale, messages }: ProductIntakePageProps) 
       messages={messages.appShell}
     >
       <section className="px-3.5 py-3.5 md:px-3.5">
+        {entrySource ? (
+          <article className="card-surface mb-3 border-brand-active/30 bg-teal-50/40 p-4">
+            <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+              <div>
+                <div className="text-xs font-bold uppercase tracking-[0.06em] text-brand-strong">
+                  {entrySource === "telegram" ? copy.entry.telegramBadge : copy.entry.messengerBadge}
+                </div>
+                <div className="mt-1 text-lg font-semibold text-ink-900">
+                  {copy.entry.title}
+                </div>
+                <div className="mt-1 text-sm text-ink-700">{copy.entry.subtitle}</div>
+              </div>
+              <span className="inline-flex rounded-full bg-white px-3 py-1 text-xs font-semibold text-brand-strong shadow-soft">
+                {copy.entry.command}
+              </span>
+            </div>
+          </article>
+        ) : null}
+
         <div className="mb-3 grid gap-3 sm:grid-cols-3">
           <article className="card-surface p-4">
             <div className="text-xs font-bold uppercase tracking-[0.06em] text-ink-500">

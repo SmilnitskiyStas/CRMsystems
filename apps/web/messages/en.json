@@ -182,6 +182,13 @@
       "notFound": "Barcode not found - create a new product record",
       "hint": "If the product already exists, item details are loaded automatically."
     },
+    "entry": {
+      "telegramBadge": "Telegram Access",
+      "messengerBadge": "Messenger Access",
+      "title": "Opened from a messenger command",
+      "subtitle": "This intake session was opened from a bot link. Add products to the batch and continue the workflow in Telegram if needed.",
+      "command": "/addproduct"
+    },
     "productForm": {
       "title": "Product Intake Form",
       "subtitle": "Scan a barcode or enter the product details before adding it into the selected batch."
@@ -246,6 +253,45 @@
       "batchDuplicate": "A batch with this number already exists for the selected store.",
       "batchClosed": "This batch is closed. Reopen it or select another open batch before adding products.",
       "batchSelect": "Select or create a batch before adding products."
+    }
+  },
+  "messengerRegistration": {
+    "metaTitle": "Messenger Registration",
+    "metaDescription": "Registration flow opened from Telegram or another messenger before the employee starts product intake.",
+    "eyebrow": "Messenger Onboarding",
+    "title": "Complete Registration",
+    "subtitle": "This page is opened from the bot after /start. Complete the profile once and then continue with product intake.",
+    "telegramUser": "Messenger User",
+    "chatId": "Chat ID",
+    "form": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "store": "Store",
+      "role": "Role"
+    },
+    "placeholders": {
+      "firstName": "John",
+      "lastName": "Smith",
+      "email": "john@crm.com"
+    },
+    "roles": {
+      "user": "User",
+      "manager": "Manager",
+      "storeManager": "Store Manager"
+    },
+    "actions": {
+      "complete": "Complete Registration",
+      "cancel": "Cancel"
+    },
+    "success": {
+      "title": "Registration completed",
+      "subtitle": "The user is now registered and can start adding products into store batches for expiry tracking.",
+      "openAddProduct": "Open Add Product Flow",
+      "commandHint": "Telegram command: /addproduct"
+    },
+    "errors": {
+      "required": "Fill in first name, last name, and email to complete registration."
     }
   },
   "batches": {
